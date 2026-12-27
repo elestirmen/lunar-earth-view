@@ -1,0 +1,59 @@
+{
+ "agirlik_sabit": {
+  "temel_ilk10_ile_ortak": 5.219,
+  "en_az": 1,
+  "ikili_ortak": 4.256675567423231,
+  "ilk100_disindan": 446
+ },
+ "agirlik_serbest": {
+  "temel_ilk10_ile_ortak": 4.804,
+  "en_az": 1,
+  "ikili_ortak": 3.7350684017350684,
+  "ilk100_disindan": 1205,
+  "kabul50": 5,
+  "kabul25": 13,
+  "kabul10": 27,
+  "ilk50_kabul50": 33,
+  "ilk50_kabul90": 6
+ },
+ "kosul1": false,
+ "kosul2": true,
+ "aday": 3567238,
+ "hucre": 1422,
+ "harita": {
+  "hucre": 1422,
+  "sira_bagintisi_en_az": 0.899193553812167,
+  "sira_bagintisi_ortalama": 0.9692720722360588,
+  "ust_pay_ortak": {
+   "%5": [
+    0.648,
+    0.507
+   ],
+   "%10": [
+    0.748,
+    0.556
+   ],
+   "%25": [
+    0.85,
+    0.699
+   ]
+  },
+  "puan_1": 12.466361999511719,
+  "puan_10": 10.8406343460083,
+  "puan_50": 9.611625671386719,
+  "birincinin_yuzde80_ustu": 34,
+  "sifir_hucre": 172
+ },
+ "ince": {
+  "yer": 60,
+  "sira_bagintisi": 0.953,
+  "ust": 0.675,
+  "rastgele": 0.949,
+  "yakinlik": 0.888,
+  "heybet": 0.972,
+  "ortanca_oran": 1.049,
+  "ust_ortanca_oran": 1.054,
+  "ilk10_ortak": 6,
+  "kosul3": true
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "title": "Low Earth over lunar terrain: code, maps and result tables",
+ "upload_type": "dataset",
+ "access_right": "open",
+ "license": "cc-by-4.0",
+ "language": "eng",
+ "creators": [
+  {
+   "name": "Arık, Ahmet Ertuğrul",
+   "affiliation": "Cappadocia University",
+   "orcid": "0000-0002-7952-4311"
+  }
+ ],
+ "description": "<p>Materials for the study \"Where does Earth hang low over the terrain? Topography, sunlight and landing access around the lunar limb\". They include the terrain-view score of 3,567,238 points between 60° and 100° from the mean sub-Earth point, with and without sunlight, the score of 1422 cells of about 100 km, results for landable points near the south pole and for nine candidate regions, the comparison of computed skylines with Apollo 17 photographs, the rules and limits set before each step, and the code.</p><p>Data and documents are licensed under CC BY 4.0 and the code under the MIT License; see LICENSE, LICENSE-DATA.md and README.md.</p>",
+ "keywords": [
+  "Moon",
+  "Earth visibility",
+  "lunar topography",
+  "illumination",
+  "landing site selection",
+  "habitability"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "10.1016/j.icarus.2015.07.039",
+   "relation": "isDerivedFrom",
+   "resource_type": "publication-article"
+  },
+  {
+   "identifier": "https://github.com/elestirmen/lunar-earth-view",
+   "relation": "isSupplementTo",
+   "resource_type": "software"
+  }
+ ]
+}

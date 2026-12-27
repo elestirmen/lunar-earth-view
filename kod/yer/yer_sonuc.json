@@ -1,0 +1,56 @@
+{
+ "nasa_kosullu": 35572,
+ "ust_ceyrek_sinirlari": {
+  "gunes": 0.346,
+  "dunya": 0.523
+ },
+ "ikisi_de_iyi": 3735,
+ "nasa_isiksiz": {
+  "y10": 0.0,
+  "ortanca": 0.39,
+  "y90": 1.83,
+  "en_yuksek": 5.24,
+  "y90_bolu_ortanca": 4.7
+ },
+ "ikisi_de_iyi_isiksiz": {
+  "y10": 0.0,
+  "ortanca": 0.65,
+  "y90": 1.93,
+  "en_yuksek": 3.45,
+  "y90_bolu_ortanca": 3.0
+ },
+ "ikincil_olcut_gecti": true,
+ "baginti": {
+  "gunes": -0.08,
+  "dunya": 0.31
+ },
+ "orientale": {
+  "alan": "Orientale, Cordillera halkasının içi (465 km)",
+  "hucre": 60,
+  "isikli_gezi_ortanca": 1.13,
+  "en_yuksek": 1.77,
+  "en_yuksek_yer": [
+   -11.1914,
+   -94.2461
+  ],
+  "en_yuksegin_sirasi": 16,
+  "kusak_ortanca": 0.57
+ },
+ "kusak": {
+  "0-30": {
+   "hucre": 491,
+   "gezi_en_yuksek": 2.11,
+   "en_iyiye_inilen": 0.53
+  },
+  "30-60": {
+   "hucre": 529,
+   "gezi_en_yuksek": 1.98,
+   "en_iyiye_inilen": 0.54
+  },
+  "60-90": {
+   "hucre": 402,
+   "gezi_en_yuksek": 1.42,
+   "en_iyiye_inilen": 0.58
+  }
+ }
+}

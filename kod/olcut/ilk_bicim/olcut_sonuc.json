@@ -1,0 +1,27 @@
+{
+ "dogrusal": {
+  "hucre": 1422,
+  "esit_agirlik_ilk10_temelle_ortak": 9.082,
+  "esit_agirlik_en_az": 7,
+  "esit_agirlik_ikili_ortak": 8.575263421976919,
+  "serbest_ilk10_temelle_ortak": 4.6985,
+  "serbest_ikili_ortak": 3.062062062062062,
+  "kabul50": 4,
+  "kabul25": 13,
+  "kabul10": 25,
+  "ilk50_kabul50": 15
+ },
+ "pareto": 74,
+ "sira": {
+  "hucre": 1422,
+  "esit_agirlik_ilk10_temelle_ortak": 6.424,
+  "esit_agirlik_en_az": 2,
+  "esit_agirlik_ikili_ortak": 5.310336176618163,
+  "serbest_ilk10_temelle_ortak": 4.908,
+  "serbest_ikili_ortak": 3.500250878073256,
+  "kabul50": 5,
+  "kabul25": 14,
+  "kabul10": 25,
+  "ilk50_kabul50": 29
+ }
+}

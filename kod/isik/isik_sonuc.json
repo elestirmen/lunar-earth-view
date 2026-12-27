@@ -1,0 +1,136 @@
+{
+ "hucre": 1422,
+ "isikli_en_yuksek": 2.11,
+ "isiksiz_en_yuksek": 12.47,
+ "siralama_bagintisi": 0.869,
+ "toplam_oran": 0.161,
+ "en_iyi_yuzde10_ortak": 0.64,
+ "enlem": {
+  "0-30": {
+   "hucre": 399,
+   "oran_ortanca": 0.199,
+   "isikli_ortanca": 1.03,
+   "isikli_en_yuksek": 2.11,
+   "isiksiz_en_yuksek": 11.13
+  },
+  "30-50": {
+   "hucre": 264,
+   "oran_ortanca": 0.188,
+   "isikli_ortanca": 0.85,
+   "isikli_en_yuksek": 2.01,
+   "isiksiz_en_yuksek": 12.47
+  },
+  "50-60": {
+   "hucre": 154,
+   "oran_ortanca": 0.158,
+   "isikli_ortanca": 0.65,
+   "isikli_en_yuksek": 1.87,
+   "isiksiz_en_yuksek": 10.45
+  },
+  "60-70": {
+   "hucre": 162,
+   "oran_ortanca": 0.119,
+   "isikli_ortanca": 0.55,
+   "isikli_en_yuksek": 1.51,
+   "isiksiz_en_yuksek": 10.05
+  },
+  "70-80": {
+   "hucre": 118,
+   "oran_ortanca": 0.105,
+   "isikli_ortanca": 0.52,
+   "isikli_en_yuksek": 1.37,
+   "isiksiz_en_yuksek": 11.74
+  },
+  "80-90": {
+   "hucre": 58,
+   "oran_ortanca": 0.086,
+   "isikli_ortanca": 0.56,
+   "isikli_en_yuksek": 1.13,
+   "isiksiz_en_yuksek": 11.8
+  }
+ },
+ "dogu_bati": {
+  "doğu": {
+   "hucre": 418,
+   "isikli_ortalama": 0.92
+  },
+  "batı": {
+   "hucre": 399,
+   "isikli_ortalama": 0.93
+  }
+ },
+ "yerler": [
+  {
+   "harf": "a",
+   "enlem": 81.6211,
+   "boylam": 23.6289,
+   "isiksiz": 10.14,
+   "isikli": 0.01,
+   "iyi_zaman": 0.0,
+   "yakin": 0.327,
+   "yakin_yarim_evre": 0.165,
+   "hucrenin_en_iyi_isiklisi": 0.335,
+   "hucre_iyi_zaman": 0.0268
+  },
+  {
+   "harf": "b",
+   "enlem": 5.4336,
+   "boylam": 79.3086,
+   "isiksiz": 10.68,
+   "isikli": 2.09,
+   "iyi_zaman": 0.0698,
+   "yakin": 0.353,
+   "yakin_yarim_evre": 0.179,
+   "hucrenin_en_iyi_isiklisi": 2.106,
+   "hucre_iyi_zaman": 0.0708
+  },
+  {
+   "harf": "c",
+   "enlem": -36.3711,
+   "boylam": 77.0273,
+   "isiksiz": 11.08,
+   "isikli": 1.79,
+   "iyi_zaman": 0.0614,
+   "yakin": 0.387,
+   "yakin_yarim_evre": 0.192,
+   "hucrenin_en_iyi_isiklisi": 1.82,
+   "hucre_iyi_zaman": 0.0629
+  },
+  {
+   "harf": "d",
+   "enlem": -77.2461,
+   "boylam": 7.5898,
+   "isiksiz": 11.73,
+   "isikli": 0.01,
+   "iyi_zaman": 0.0,
+   "yakin": 0.348,
+   "yakin_yarim_evre": 0.172,
+   "hucrenin_en_iyi_isiklisi": 0.133,
+   "hucre_iyi_zaman": 0.011
+  },
+  {
+   "harf": "e",
+   "enlem": -44.1211,
+   "boylam": -74.9414,
+   "isiksiz": 12.44,
+   "isikli": 1.81,
+   "iyi_zaman": 0.0512,
+   "yakin": 0.345,
+   "yakin_yarim_evre": 0.172,
+   "hucrenin_en_iyi_isiklisi": 1.817,
+   "hucre_iyi_zaman": 0.0518
+  },
+  {
+   "harf": "f",
+   "enlem": 82.4961,
+   "boylam": -70.2461,
+   "isiksiz": 10.47,
+   "isikli": 0.13,
+   "iyi_zaman": 0.0,
+   "yakin": 0.328,
+   "yakin_yarim_evre": 0.162,
+   "hucrenin_en_iyi_isiklisi": 0.576,
+   "hucre_iyi_zaman": 0.0571
+  }
+ ]
+}

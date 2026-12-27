@@ -1,0 +1,47 @@
+{
+ "Connecting Ridge": {
+  "hucre": 67600,
+  "inilebilir_60": 0.265,
+  "uygun_5": 0.395,
+  "inilebilirlerin_uygunu": 0.9999,
+  "uygunlarin_bulunani": 0.671,
+  "inilebilirlerde_egim_y95": 8.5,
+  "kot_farki_ortanca": 0.28,
+  "kot_farki_y95": 2.9
+ },
+ "Nobile Rim 1": {
+  "hucre": 106602,
+  "inilebilir_60": 0.15,
+  "uygun_5": 0.204,
+  "inilebilirlerin_uygunu": 0.9999,
+  "uygunlarin_bulunani": 0.736,
+  "inilebilirlerde_egim_y95": 8.2,
+  "kot_farki_ortanca": -0.11,
+  "kot_farki_y95": 4.7
+ },
+ "Malapert Massif": {
+  "hucre": 117992,
+  "inilebilir_60": 0.108,
+  "uygun_5": 0.171,
+  "inilebilirlerin_uygunu": 1.0,
+  "uygunlarin_bulunani": 0.631,
+  "inilebilirlerde_egim_y95": 8.6,
+  "kot_farki_ortanca": 0.26,
+  "kot_farki_y95": 3.6
+ },
+ "Haworth": {
+  "hucre": 240100,
+  "inilebilir_60": 0.386,
+  "uygun_5": 0.514,
+  "inilebilirlerin_uygunu": 0.9999,
+  "uygunlarin_bulunani": 0.751,
+  "inilebilirlerde_egim_y95": 8.7,
+  "kot_farki_ortanca": 0.16,
+  "kot_farki_y95": 2.8
+ },
+ "hepsi": {
+  "inilebilir": 139311,
+  "uygun_pay": 0.9999,
+  "gecti": true
+ }
+}

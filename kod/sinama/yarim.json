@@ -1,0 +1,80 @@
+{
+ "59 m": {
+  "tam_uzak": {
+   "kare": 155,
+   "ortanca": 0.026,
+   "y90": 0.071,
+   "en_buyuk": 0.19,
+   "sinir_0_3_ustu": 0,
+   "sinir_0_5_ustu": 0
+  },
+  "yari_uzak": {
+   "kare": 155,
+   "ortanca": 0.064,
+   "y90": 0.243,
+   "en_buyuk": 1.69,
+   "sinir_0_3_ustu": 12,
+   "sinir_0_5_ustu": 8
+  },
+  "ucte_bir_uzak": {
+   "kare": 149,
+   "ortanca": 0.03,
+   "y90": 0.094,
+   "en_buyuk": 0.49,
+   "sinir_0_3_ustu": 2,
+   "sinir_0_5_ustu": 0
+  }
+ },
+ "237 m": {
+  "tam_uzak": {
+   "kare": 150,
+   "ortanca": 0.026,
+   "y90": 0.074,
+   "en_buyuk": 0.91,
+   "sinir_0_3_ustu": 4,
+   "sinir_0_5_ustu": 1
+  },
+  "yari_uzak": {
+   "kare": 150,
+   "ortanca": 0.07,
+   "y90": 0.273,
+   "en_buyuk": 3.23,
+   "sinir_0_3_ustu": 13,
+   "sinir_0_5_ustu": 10
+  },
+  "ucte_bir_uzak": {
+   "kare": 147,
+   "ortanca": 0.035,
+   "y90": 0.097,
+   "en_buyuk": 0.74,
+   "sinir_0_3_ustu": 4,
+   "sinir_0_5_ustu": 1
+  }
+ },
+ "5 m": {
+  "tam_uzak": {
+   "kare": 155,
+   "ortanca": 0.013,
+   "y90": 0.065,
+   "en_buyuk": 0.14,
+   "sinir_0_3_ustu": 0,
+   "sinir_0_5_ustu": 0
+  },
+  "yari_uzak": {
+   "kare": 155,
+   "ortanca": 0.036,
+   "y90": 0.176,
+   "en_buyuk": 1.76,
+   "sinir_0_3_ustu": 7,
+   "sinir_0_5_ustu": 2
+  },
+  "ucte_bir_uzak": {
+   "kare": 148,
+   "ortanca": 0.017,
+   "y90": 0.071,
+   "en_buyuk": 0.3,
+   "sinir_0_3_ustu": 0,
+   "sinir_0_5_ustu": 0
+  }
+ }
+}

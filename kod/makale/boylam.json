@@ -1,0 +1,22 @@
+{
+ "0-30": {
+  "hucre": 74,
+  "oran_ortanca": 0.027,
+  "en_yuksek": 0.53
+ },
+ "30-60": {
+  "hucre": 78,
+  "oran_ortanca": 0.085,
+  "en_yuksek": 1.2
+ },
+ "60-90": {
+  "hucre": 92,
+  "oran_ortanca": 0.13,
+  "en_yuksek": 1.51
+ },
+ "90-180": {
+  "hucre": 94,
+  "oran_ortanca": 0.179,
+  "en_yuksek": 1.37
+ }
+}

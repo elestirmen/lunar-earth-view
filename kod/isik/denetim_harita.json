@@ -1,0 +1,23 @@
+{
+ "Güneş": {
+  "nokta": 1000,
+  "baginti": 0.9972,
+  "ortanca_mutlak_fark": 0.002,
+  "ortalama_fark": 0.0005,
+  "y95": 0.017,
+  "en_buyuk": 0.065,
+  "gecti": true
+ },
+ "Dünya": {
+  "nokta": 1000,
+  "baginti": 0.999,
+  "ortanca_mutlak_fark": 0.0,
+  "ortalama_fark": 0.0004,
+  "y95": 0.03,
+  "en_buyuk": 0.261,
+  "gecti": true,
+  "ara_nokta": 371,
+  "ara_baginti": 0.9934,
+  "ara_ortanca": 0.0045
+ }
+}

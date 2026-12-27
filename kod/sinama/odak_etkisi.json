@@ -1,0 +1,66 @@
+{
+ "60.0": [
+  {
+   "kare": "AS17-137-20911",
+   "dunya_sirt_foto_59 m": 17.24,
+   "dunya_sirt_hesap_59 m": 16.76,
+   "kok_59 m": 0.509
+  },
+  {
+   "kare": "AS17-137-20957",
+   "dunya_sirt_foto_59 m": 17.28,
+   "dunya_sirt_hesap_59 m": 16.77,
+   "kok_59 m": 0.514
+  },
+  {
+   "kare": "AS17-137-20958",
+   "dunya_sirt_foto_59 m": 17.17,
+   "dunya_sirt_hesap_59 m": 16.77,
+   "kok_59 m": 0.404
+  },
+  {
+   "kare": "AS17-137-20959",
+   "dunya_sirt_foto_59 m": 17.2,
+   "dunya_sirt_hesap_59 m": 16.77,
+   "kok_59 m": 0.436
+  },
+  {
+   "kare": "AS17-137-20960",
+   "dunya_sirt_foto_59 m": NaN,
+   "dunya_sirt_hesap_59 m": NaN,
+   "kok_59 m": 0.22
+  }
+ ],
+ "61.5": [
+  {
+   "kare": "AS17-137-20911",
+   "dunya_sirt_foto_59 m": 16.78,
+   "dunya_sirt_hesap_59 m": 16.75,
+   "kok_59 m": 0.087
+  },
+  {
+   "kare": "AS17-137-20957",
+   "dunya_sirt_foto_59 m": 16.86,
+   "dunya_sirt_hesap_59 m": 16.77,
+   "kok_59 m": 0.104
+  },
+  {
+   "kare": "AS17-137-20958",
+   "dunya_sirt_foto_59 m": 16.74,
+   "dunya_sirt_hesap_59 m": 16.77,
+   "kok_59 m": 0.056
+  },
+  {
+   "kare": "AS17-137-20959",
+   "dunya_sirt_foto_59 m": 16.76,
+   "dunya_sirt_hesap_59 m": 16.77,
+   "kok_59 m": 0.049
+  },
+  {
+   "kare": "AS17-137-20960",
+   "dunya_sirt_foto_59 m": NaN,
+   "dunya_sirt_hesap_59 m": NaN,
+   "kok_59 m": 0.062
+  }
+ ]
+}

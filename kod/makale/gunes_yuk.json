@@ -1,0 +1,44 @@
+{
+ "a": {
+  "pay": 0.165,
+  "gunes_ortanca": -5.3,
+  "gunes_y90": 0.9,
+  "gunes_en_yuksek": 5.6,
+  "ufkun_ustunde": 0.137
+ },
+ "b": {
+  "pay": 0.178,
+  "gunes_ortanca": -5.9,
+  "gunes_y90": 61.6,
+  "gunes_en_yuksek": 82.8,
+  "ufkun_ustunde": 0.463
+ },
+ "c": {
+  "pay": 0.192,
+  "gunes_ortanca": -9.7,
+  "gunes_y90": 41.6,
+  "gunes_en_yuksek": 53.6,
+  "ufkun_ustunde": 0.422
+ },
+ "d": {
+  "pay": 0.172,
+  "gunes_ortanca": -8.2,
+  "gunes_y90": -1.4,
+  "gunes_en_yuksek": 4.3,
+  "ufkun_ustunde": 0.05
+ },
+ "e": {
+  "pay": 0.171,
+  "gunes_ortanca": -11.3,
+  "gunes_y90": 37.1,
+  "gunes_en_yuksek": 46.8,
+  "ufkun_ustunde": 0.406
+ },
+ "f": {
+  "pay": 0.163,
+  "gunes_ortanca": -3.5,
+  "gunes_y90": 5.5,
+  "gunes_en_yuksek": 8.3,
+  "ufkun_ustunde": 0.352
+ }
+}

@@ -1,0 +1,491 @@
+{
+ "yer": 60,
+ "uyusma": 0.917,
+ "gecti": true,
+ "kaba_var": 27,
+ "ince_var": 22,
+ "yalniz_kaba": 5,
+ "yalniz_ince": 0,
+ "yerler": [
+  {
+   "kume": "üst",
+   "enlem": -44.1079,
+   "boylam": -74.9047,
+   "isikli": 1.9881,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": 88.0849,
+   "boylam": -60.0393,
+   "isikli": 0.011,
+   "yol_237": 0,
+   "yol_60": 85
+  },
+  {
+   "kume": "üst",
+   "enlem": 39.6355,
+   "boylam": 72.3484,
+   "isikli": 1.9161,
+   "yol_237": 572,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": -84.2725,
+   "boylam": -51.8874,
+   "isikli": 0.1076,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": 1.0105,
+   "boylam": -75.21,
+   "isikli": 2.1009,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": 52.0784,
+   "boylam": 78.4453,
+   "isikli": 1.8548,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": -26.0369,
+   "boylam": 80.8555,
+   "isikli": 1.8788,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": -72.4336,
+   "boylam": -30.4181,
+   "isikli": 0.1247,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": 47.6638,
+   "boylam": -80.1719,
+   "isikli": 1.7943,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": 81.6475,
+   "boylam": 23.4927,
+   "isikli": 0.0135,
+   "yol_237": 0,
+   "yol_60": 1604
+  },
+  {
+   "kume": "üst",
+   "enlem": -39.7197,
+   "boylam": 85.6211,
+   "isikli": 2.0352,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": 80.335,
+   "boylam": -51.0735,
+   "isikli": 0.0378,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": 71.6541,
+   "boylam": 57.8086,
+   "isikli": 0.4448,
+   "yol_237": 335,
+   "yol_60": 350
+  },
+  {
+   "kume": "üst",
+   "enlem": 58.6836,
+   "boylam": -77.9258,
+   "isikli": 1.5112,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": -59.1902,
+   "boylam": 78.4832,
+   "isikli": 1.4966,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "rastgele",
+   "enlem": 51.7822,
+   "boylam": -81.7468,
+   "isikli": 1.8039,
+   "yol_237": 572,
+   "yol_60": -1
+  },
+  {
+   "kume": "rastgele",
+   "enlem": -50.2461,
+   "boylam": -73.2248,
+   "isikli": 1.4038,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "rastgele",
+   "enlem": -63.7166,
+   "boylam": -62.9961,
+   "isikli": 0.8958,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "rastgele",
+   "enlem": -11.3867,
+   "boylam": -85.9826,
+   "isikli": 1.5666,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "rastgele",
+   "enlem": 9.0928,
+   "boylam": 73.2261,
+   "isikli": 1.3636,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "rastgele",
+   "enlem": -8.0388,
+   "boylam": 91.8219,
+   "isikli": 1.3361,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "rastgele",
+   "enlem": 81.448,
+   "boylam": -114.2204,
+   "isikli": 0.2365,
+   "yol_237": 0,
+   "yol_60": 60
+  },
+  {
+   "kume": "rastgele",
+   "enlem": 15.1848,
+   "boylam": -93.2461,
+   "isikli": 1.3929,
+   "yol_237": 237,
+   "yol_60": 230
+  },
+  {
+   "kume": "rastgele",
+   "enlem": 50.4678,
+   "boylam": 94.785,
+   "isikli": 1.1327,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "rastgele",
+   "enlem": -35.2383,
+   "boylam": -90.1685,
+   "isikli": 1.1345,
+   "yol_237": 237,
+   "yol_60": 300
+  },
+  {
+   "kume": "rastgele",
+   "enlem": 26.0664,
+   "boylam": -77.5586,
+   "isikli": 0.8152,
+   "yol_237": 0,
+   "yol_60": 85
+  },
+  {
+   "kume": "rastgele",
+   "enlem": -40.4648,
+   "boylam": -93.4952,
+   "isikli": 0.8224,
+   "yol_237": 474,
+   "yol_60": 540
+  },
+  {
+   "kume": "rastgele",
+   "enlem": -84.5039,
+   "boylam": 172.0977,
+   "isikli": 0.3947,
+   "yol_237": 711,
+   "yol_60": 735
+  },
+  {
+   "kume": "rastgele",
+   "enlem": -38.4907,
+   "boylam": 97.6079,
+   "isikli": 0.5122,
+   "yol_237": 572,
+   "yol_60": 555
+  },
+  {
+   "kume": "rastgele",
+   "enlem": 35.3464,
+   "boylam": 99.0586,
+   "isikli": 0.2209,
+   "yol_237": 0,
+   "yol_60": 60
+  },
+  {
+   "kume": "üst",
+   "enlem": -77.2461,
+   "boylam": 7.4405,
+   "isikli": 0.0143,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": -41.8086,
+   "boylam": -80.2961,
+   "isikli": 2.1681,
+   "yol_237": 335,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": 42.1475,
+   "boylam": 80.321,
+   "isikli": 2.0204,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": 82.5291,
+   "boylam": -70.2461,
+   "isikli": 0.172,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": -78.8909,
+   "boylam": 25.4035,
+   "isikli": 0.003,
+   "yol_237": 0,
+   "yol_60": 480
+  },
+  {
+   "kume": "üst",
+   "enlem": -19.0796,
+   "boylam": 79.274,
+   "isikli": 2.0427,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": -36.3975,
+   "boylam": 77.0028,
+   "isikli": 1.8292,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": 5.4072,
+   "boylam": 79.3285,
+   "isikli": 2.1716,
+   "yol_237": 474,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": 12.6572,
+   "boylam": -80.3779,
+   "isikli": 1.9967,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": -89.3586,
+   "boylam": 147.0956,
+   "isikli": 0.0107,
+   "yol_237": 237,
+   "yol_60": 290
+  },
+  {
+   "kume": "üst",
+   "enlem": -44.3608,
+   "boylam": -83.1822,
+   "isikli": 1.9519,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": -65.1572,
+   "boylam": 74.7073,
+   "isikli": 1.5613,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": -53.8843,
+   "boylam": -86.264,
+   "isikli": 1.8251,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": 25.1421,
+   "boylam": -83.6898,
+   "isikli": 1.869,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "üst",
+   "enlem": -53.4871,
+   "boylam": 87.3288,
+   "isikli": 1.8166,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "rastgele",
+   "enlem": -71.7178,
+   "boylam": 81.8975,
+   "isikli": 1.0723,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "rastgele",
+   "enlem": -37.3921,
+   "boylam": 81.8794,
+   "isikli": 1.7307,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "rastgele",
+   "enlem": 63.647,
+   "boylam": -63.5883,
+   "isikli": 1.0601,
+   "yol_237": 237,
+   "yol_60": 600
+  },
+  {
+   "kume": "rastgele",
+   "enlem": -4.552,
+   "boylam": 79.7527,
+   "isikli": 1.5902,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "rastgele",
+   "enlem": 67.2178,
+   "boylam": -92.4442,
+   "isikli": 0.799,
+   "yol_237": 474,
+   "yol_60": 484
+  },
+  {
+   "kume": "rastgele",
+   "enlem": -42.7803,
+   "boylam": 78.3031,
+   "isikli": 1.1789,
+   "yol_237": 474,
+   "yol_60": 480
+  },
+  {
+   "kume": "rastgele",
+   "enlem": 52.4119,
+   "boylam": -93.293,
+   "isikli": 1.0969,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "rastgele",
+   "enlem": -12.1211,
+   "boylam": -81.0028,
+   "isikli": 1.1832,
+   "yol_237": 237,
+   "yol_60": 350
+  },
+  {
+   "kume": "rastgele",
+   "enlem": -62.0303,
+   "boylam": 58.9508,
+   "isikli": 0.6326,
+   "yol_237": -1,
+   "yol_60": -1
+  },
+  {
+   "kume": "rastgele",
+   "enlem": -3.9348,
+   "boylam": -80.6343,
+   "isikli": 0.9381,
+   "yol_237": 237,
+   "yol_60": 180
+  },
+  {
+   "kume": "rastgele",
+   "enlem": 41.8152,
+   "boylam": -75.8008,
+   "isikli": 0.7382,
+   "yol_237": 474,
+   "yol_60": -1
+  },
+  {
+   "kume": "rastgele",
+   "enlem": 66.7293,
+   "boylam": -103.4336,
+   "isikli": 0.7334,
+   "yol_237": 711,
+   "yol_60": 590
+  },
+  {
+   "kume": "rastgele",
+   "enlem": 58.9534,
+   "boylam": -31.489,
+   "isikli": 0.201,
+   "yol_237": 809,
+   "yol_60": 784
+  },
+  {
+   "kume": "rastgele",
+   "enlem": 52.2737,
+   "boylam": -43.1092,
+   "isikli": 0.1338,
+   "yol_237": 0,
+   "yol_60": 145
+  },
+  {
+   "kume": "rastgele",
+   "enlem": -30.7539,
+   "boylam": 98.7852,
+   "isikli": 0.1386,
+   "yol_237": 237,
+   "yol_60": 230
+  }
+ ]
+}

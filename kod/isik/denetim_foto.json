@@ -1,0 +1,969 @@
+{
+ "ozet": {
+  "kare": 144,
+  "nokta": 340559,
+  "golge_payi": 0.001,
+  "auc_kare": 3,
+  "auc": 0.996,
+  "auc_ortanca": 0.995,
+  "durak": {
+   "1": {
+    "gunes": [
+     17.6,
+     97.5
+    ],
+    "golge_payi": 0.009,
+    "auc": [
+     [
+      "20408",
+      0.995
+     ],
+     [
+      "20430",
+      1.0
+     ],
+     [
+      "20431",
+      0.993
+     ]
+    ]
+   },
+   "2": {
+    "gunes": [
+     27.3,
+     101.7
+    ],
+    "golge_payi": 0.0,
+    "auc": []
+   },
+   "3": {
+    "gunes": [
+     28.0,
+     102.1
+    ],
+    "golge_payi": 0.0,
+    "auc": []
+   },
+   "4": {
+    "gunes": [
+     28.5,
+     102.4
+    ],
+    "golge_payi": 0.0,
+    "auc": []
+   },
+   "5": {
+    "gunes": [
+     29.0,
+     102.7
+    ],
+    "golge_payi": 0.0,
+    "auc": []
+   },
+   "6": {
+    "gunes": [
+     37.7,
+     107.6
+    ],
+    "golge_payi": 0.0,
+    "auc": []
+   },
+   "7": {
+    "gunes": [
+     38.2,
+     107.9
+    ],
+    "golge_payi": 0.0,
+    "auc": []
+   },
+   "8": {
+    "gunes": [
+     38.5,
+     108.1
+    ],
+    "golge_payi": 0.0,
+    "auc": []
+   },
+   "9": {
+    "gunes": [
+     39.1,
+     108.4
+    ],
+    "golge_payi": 0.0,
+    "auc": []
+   }
+  }
+ },
+ "kare": [
+  {
+   "kare": "AS17-134-20408",
+   "durak": "1",
+   "nokta": 2064,
+   "golge_pay": 0.046,
+   "auc": 0.995,
+   "cift": 185180
+  },
+  {
+   "kare": "AS17-134-20418",
+   "durak": "1",
+   "nokta": 143,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-134-20419",
+   "durak": "1",
+   "nokta": 947,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-134-20420",
+   "durak": "1",
+   "nokta": 2079,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-134-20421",
+   "durak": "1",
+   "nokta": 3212,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-134-20422",
+   "durak": "1",
+   "nokta": 2279,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-134-20423",
+   "durak": "1",
+   "nokta": 2202,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-134-20424",
+   "durak": "1",
+   "nokta": 1463,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-134-20425",
+   "durak": "1",
+   "nokta": 1086,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-134-20426",
+   "durak": "1",
+   "nokta": 1785,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-134-20427",
+   "durak": "1",
+   "nokta": 2876,
+   "golge_pay": 0.002
+  },
+  {
+   "kare": "AS17-134-20428",
+   "durak": "1",
+   "nokta": 3281,
+   "golge_pay": 0.002
+  },
+  {
+   "kare": "AS17-134-20429",
+   "durak": "1",
+   "nokta": 3326,
+   "golge_pay": 0.002
+  },
+  {
+   "kare": "AS17-134-20430",
+   "durak": "1",
+   "nokta": 3000,
+   "golge_pay": 0.027,
+   "auc": 1.0,
+   "cift": 236439
+  },
+  {
+   "kare": "AS17-134-20431",
+   "durak": "1",
+   "nokta": 2467,
+   "golge_pay": 0.04,
+   "auc": 0.993,
+   "cift": 232162
+  },
+  {
+   "kare": "AS17-137-20926",
+   "durak": "2",
+   "nokta": 1871,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20938",
+   "durak": "2",
+   "nokta": 501,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20939",
+   "durak": "2",
+   "nokta": 1035,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20940",
+   "durak": "2",
+   "nokta": 1530,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20941",
+   "durak": "2",
+   "nokta": 2308,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20942",
+   "durak": "2",
+   "nokta": 1805,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20943",
+   "durak": "2",
+   "nokta": 654,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20944",
+   "durak": "2",
+   "nokta": 1354,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20945",
+   "durak": "2",
+   "nokta": 2142,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20946",
+   "durak": "2",
+   "nokta": 2573,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20947",
+   "durak": "2",
+   "nokta": 2756,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20948",
+   "durak": "2",
+   "nokta": 3016,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20949",
+   "durak": "2",
+   "nokta": 3214,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20950",
+   "durak": "2",
+   "nokta": 3260,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20951",
+   "durak": "2",
+   "nokta": 3266,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20952",
+   "durak": "2",
+   "nokta": 3383,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20953",
+   "durak": "2",
+   "nokta": 3231,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20954",
+   "durak": "2",
+   "nokta": 3218,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20956",
+   "durak": "2",
+   "nokta": 2871,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-138-21156",
+   "durak": "3",
+   "nokta": 1087,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-138-21159",
+   "durak": "3",
+   "nokta": 2900,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-138-21161",
+   "durak": "3",
+   "nokta": 3368,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-138-21172",
+   "durak": "3",
+   "nokta": 2937,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-138-21174",
+   "durak": "3",
+   "nokta": 3400,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-138-21176",
+   "durak": "3",
+   "nokta": 3420,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-138-21177",
+   "durak": "3",
+   "nokta": 3485,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20997",
+   "durak": "4",
+   "nokta": 1523,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20998",
+   "durak": "4",
+   "nokta": 1142,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-20999",
+   "durak": "4",
+   "nokta": 1930,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-21000",
+   "durak": "4",
+   "nokta": 2825,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-21001",
+   "durak": "4",
+   "nokta": 3125,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-21002",
+   "durak": "4",
+   "nokta": 3343,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-21003",
+   "durak": "4",
+   "nokta": 3325,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-21004",
+   "durak": "4",
+   "nokta": 3327,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-21006",
+   "durak": "4",
+   "nokta": 1696,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-21007",
+   "durak": "4",
+   "nokta": 911,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-21008",
+   "durak": "4",
+   "nokta": 344,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-21009",
+   "durak": "4",
+   "nokta": 842,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-21010",
+   "durak": "4",
+   "nokta": 695,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-21011",
+   "durak": "4",
+   "nokta": 801,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-21012",
+   "durak": "4",
+   "nokta": 1620,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-21013",
+   "durak": "4",
+   "nokta": 2246,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-21014",
+   "durak": "4",
+   "nokta": 3324,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-21015",
+   "durak": "4",
+   "nokta": 3362,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-21016",
+   "durak": "4",
+   "nokta": 3334,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-21017",
+   "durak": "4",
+   "nokta": 2568,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-137-21026",
+   "durak": "4",
+   "nokta": 1240,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-145-22166",
+   "durak": "5",
+   "nokta": 2551,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-145-22167",
+   "durak": "5",
+   "nokta": 2723,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-145-22168",
+   "durak": "5",
+   "nokta": 3247,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-145-22169",
+   "durak": "5",
+   "nokta": 3311,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-145-22170",
+   "durak": "5",
+   "nokta": 2920,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-145-22171",
+   "durak": "5",
+   "nokta": 2712,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-145-22172",
+   "durak": "5",
+   "nokta": 2238,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-145-22174",
+   "durak": "5",
+   "nokta": 1730,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-145-22175",
+   "durak": "5",
+   "nokta": 1934,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-145-22176",
+   "durak": "5",
+   "nokta": 2726,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-145-22177",
+   "durak": "5",
+   "nokta": 3001,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-145-22178",
+   "durak": "5",
+   "nokta": 3298,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-145-22179",
+   "durak": "5",
+   "nokta": 3318,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-145-22180",
+   "durak": "5",
+   "nokta": 3378,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-145-22181",
+   "durak": "5",
+   "nokta": 3340,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-145-22182",
+   "durak": "5",
+   "nokta": 3331,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-140-21484",
+   "durak": "6",
+   "nokta": 103,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-140-21485",
+   "durak": "6",
+   "nokta": 1650,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-140-21489",
+   "durak": "6",
+   "nokta": 1319,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-140-21490",
+   "durak": "6",
+   "nokta": 2574,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-140-21491",
+   "durak": "6",
+   "nokta": 3236,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-140-21492",
+   "durak": "6",
+   "nokta": 3377,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-140-21493",
+   "durak": "6",
+   "nokta": 3246,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-140-21494",
+   "durak": "6",
+   "nokta": 3111,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-140-21495",
+   "durak": "6",
+   "nokta": 2959,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-140-21496",
+   "durak": "6",
+   "nokta": 3003,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-140-21497",
+   "durak": "6",
+   "nokta": 3051,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22340",
+   "durak": "7",
+   "nokta": 772,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22341",
+   "durak": "7",
+   "nokta": 1071,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22342",
+   "durak": "7",
+   "nokta": 1393,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22343",
+   "durak": "7",
+   "nokta": 1428,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22345",
+   "durak": "7",
+   "nokta": 3125,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22346",
+   "durak": "7",
+   "nokta": 3249,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22347",
+   "durak": "7",
+   "nokta": 3231,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22348",
+   "durak": "7",
+   "nokta": 2814,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22349",
+   "durak": "7",
+   "nokta": 2667,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22350",
+   "durak": "7",
+   "nokta": 2775,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22351",
+   "durak": "7",
+   "nokta": 3108,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22352",
+   "durak": "7",
+   "nokta": 3357,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22353",
+   "durak": "7",
+   "nokta": 2775,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22354",
+   "durak": "7",
+   "nokta": 1407,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22355",
+   "durak": "7",
+   "nokta": 527,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22363",
+   "durak": "7",
+   "nokta": 241,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22377",
+   "durak": "8",
+   "nokta": 192,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22379",
+   "durak": "8",
+   "nokta": 1749,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22380",
+   "durak": "8",
+   "nokta": 3158,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22381",
+   "durak": "8",
+   "nokta": 3152,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22382",
+   "durak": "8",
+   "nokta": 2940,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22383",
+   "durak": "8",
+   "nokta": 2848,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22384",
+   "durak": "8",
+   "nokta": 2984,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22385",
+   "durak": "8",
+   "nokta": 3053,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22386",
+   "durak": "8",
+   "nokta": 3187,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22387",
+   "durak": "8",
+   "nokta": 3091,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22388",
+   "durak": "8",
+   "nokta": 2660,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22389",
+   "durak": "8",
+   "nokta": 2082,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22390",
+   "durak": "8",
+   "nokta": 1455,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22392",
+   "durak": "8",
+   "nokta": 1197,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22393",
+   "durak": "8",
+   "nokta": 1541,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22394",
+   "durak": "8",
+   "nokta": 1463,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22395",
+   "durak": "8",
+   "nokta": 1871,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22396",
+   "durak": "8",
+   "nokta": 2056,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22397",
+   "durak": "8",
+   "nokta": 1439,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22424",
+   "durak": "9",
+   "nokta": 2584,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22425",
+   "durak": "9",
+   "nokta": 1852,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22426",
+   "durak": "9",
+   "nokta": 1602,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22427",
+   "durak": "9",
+   "nokta": 1262,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22428",
+   "durak": "9",
+   "nokta": 556,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22432",
+   "durak": "9",
+   "nokta": 3320,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22433",
+   "durak": "9",
+   "nokta": 3360,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22434",
+   "durak": "9",
+   "nokta": 3340,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22435",
+   "durak": "9",
+   "nokta": 3165,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22436",
+   "durak": "9",
+   "nokta": 3163,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22437",
+   "durak": "9",
+   "nokta": 3098,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22438",
+   "durak": "9",
+   "nokta": 3041,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22439",
+   "durak": "9",
+   "nokta": 3121,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22440",
+   "durak": "9",
+   "nokta": 3132,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22441",
+   "durak": "9",
+   "nokta": 3303,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22442",
+   "durak": "9",
+   "nokta": 2010,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22443",
+   "durak": "9",
+   "nokta": 1155,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22444",
+   "durak": "9",
+   "nokta": 2019,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22446",
+   "durak": "9",
+   "nokta": 3038,
+   "golge_pay": 0.0
+  },
+  {
+   "kare": "AS17-146-22448",
+   "durak": "9",
+   "nokta": 2675,
+   "golge_pay": 0.0
+  }
+ ]
+}

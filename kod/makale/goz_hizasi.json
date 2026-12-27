@@ -1,0 +1,13 @@
+{
+ "aday": 3567238,
+ "eski_puanla_fark_ortanca": 0.028,
+ "baginti": 0.67,
+ "ust_yuzde5_ortak": 0.083,
+ "ust_yuzde10_ortak": 0.14,
+ "goz_ustu_en_yuksek": 6.62,
+ "goz_ustu_hucre_ortanca": 1.5,
+ "en_iyi_noktada_goz_ustu_payi": {
+  "hepsi": 0.123,
+  "ust5": 0.085
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "a": {
+  "azimut": 203.9,
+  "ufuk": 0.2,
+  "sirt_km": 13.7,
+  "sirt_kot": 106,
+  "dip_kot": -3021,
+  "dip_km": 5.5,
+  "gorunen_en_alcak": -3021,
+  "gorunen_en_alcak_km": 5.5,
+  "ilk_1km_egim": -30.9
+ },
+ "b": {
+  "azimut": 269.0,
+  "ufuk": 2.7,
+  "sirt_km": 29.9,
+  "sirt_kot": 1651,
+  "dip_kot": -2289,
+  "dip_km": 5.3,
+  "gorunen_en_alcak": -2289,
+  "gorunen_en_alcak_km": 5.3,
+  "ilk_1km_egim": -31.6
+ },
+ "c": {
+  "azimut": 277.8,
+  "ufuk": 6.4,
+  "sirt_km": 14.2,
+  "sirt_kot": 1636,
+  "dip_kot": -1677,
+  "dip_km": 6.0,
+  "gorunen_en_alcak": -1677,
+  "gorunen_en_alcak_km": 6.0,
+  "ilk_1km_egim": -28.0
+ },
+ "d": {
+  "azimut": 352.2,
+  "ufuk": 3.4,
+  "sirt_km": 15.6,
+  "sirt_kot": 995,
+  "dip_kot": -2462,
+  "dip_km": 5.5,
+  "gorunen_en_alcak": -2462,
+  "gorunen_en_alcak_km": 5.5,
+  "ilk_1km_egim": -32.6
+ },
+ "e": {
+  "azimut": 79.4,
+  "ufuk": 4.5,
+  "sirt_km": 16.6,
+  "sirt_kot": 1390,
+  "dip_kot": -2444,
+  "dip_km": 5.0,
+  "gorunen_en_alcak": -2444,
+  "gorunen_en_alcak_km": 5.0,
+  "ilk_1km_egim": -33.1
+ },
+ "f": {
+  "azimut": 109.6,
+  "ufuk": 4.6,
+  "sirt_km": 16.3,
+  "sirt_kot": 1404,
+  "dip_kot": -2068,
+  "dip_km": 6.2,
+  "gorunen_en_alcak": -2068,
+  "gorunen_en_alcak_km": 6.2,
+  "ilk_1km_egim": -32.0
+ }
+}

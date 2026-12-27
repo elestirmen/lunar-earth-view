@@ -1,0 +1,20 @@
+{
+ "Dünya": {
+  "an": 677,
+  "en_buyuk": 0.035,
+  "ortanca": 0.028,
+  "boylam_en_buyuk": 0.025,
+  "enlem_en_buyuk": 0.024,
+  "boylam_ort": -0.018,
+  "enlem_ort": 0.022
+ },
+ "Güneş": {
+  "an": 677,
+  "en_buyuk": 0.372,
+  "ortanca": 0.094,
+  "boylam_en_buyuk": 0.371,
+  "enlem_en_buyuk": 0.041,
+  "boylam_ort": 0.036,
+  "enlem_ort": -0.0
+ }
+}

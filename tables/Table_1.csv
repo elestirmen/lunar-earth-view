@@ -1,0 +1,17 @@
+﻿Test,Limit set beforehand,Result,Outcome
+"Earth-to-ridge angle in Apollo 17 photographs, 59 m model",≤0.5° in every frame,0.08-0.20° (4 frames),met
+"Skyline beyond 3 km, 59 m model, median of frames",≤0.3°,0.026° (155 frames),met
+"Skyline beyond 3 km, 237 m model, median of frames",≤0.5°,0.026° (150 frames),met
+Places kept in the top ten when X and d₀ vary,≥7 of 10,5.2,not met
+Places in the top ten in over half of 2000 trials,≥5,5,met
+"S at 60 places, 237 m against 60 m models, rank correlation",≥0.8,0.95,met
+Sub-Earth and subsolar points against Horizons,≤0.1°,0.035° and 0.37°,not met for the Sun
+"Sun visibility against published LOLA maps, 1000 points","r ≥0.95, median difference ≤0.03","0.997, 0.002",met
+"Earth visibility against published LOLA maps, 1000 points","r ≥0.95, median difference ≤0.03","0.999, 0.000",met
+"Ssun under 150 definitions, rank correlation of cells",≥0.90,0.92 (lowest),met
+"Ssun at 60 places, 237 m against 60 m models, rank correlation",≥0.8,0.98,met
+Shadows in Apollo 17 photographs,at least 2% of the strip in shadow,0.1% in shadow,inconclusive
+Position of the candidate-region map,≤1 km,<0.3 km,met
+Landable points that also pass on 5 m models,≥90%,"99.99% of 139,311",met
+"Access to a landable point, 237 m against 60 m models, 60 places",≥80% agreement,92%,met
+"90th percentile of S over its median, well-lit points with good Earth visibility",≥2,3.0,met
