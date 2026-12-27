@@ -1,0 +1,13 @@
+{
+ "yer": 20,
+ "baginti": 0.9996,
+ "oran": {
+  "ortanca": 0.985,
+  "en_az": 0.894,
+  "en_cok": 1.007
+ },
+ "iyi_zaman_farki_yuzde_puan": {
+  "ortanca": -0.09,
+  "en_buyuk": 0.81
+ }
+}

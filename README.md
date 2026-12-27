@@ -36,7 +36,7 @@ Latitudes and longitudes are in degrees on a sphere of radius 1737.4 km, longitu
 | `slope_deg`, `within_6deg` | Slope; 1 if the point is within 6° of the pole, 0 if it belongs to a part of a candidate region farther away |
 | `sun_visible_share`, `earth_visible_share` | Share of time in which any part of the Sun or of Earth is visible |
 
-A score is not a measure of beauty. The order of the highest scores depends on the details of the definition, so the tables should not be used as a ranking of sites.
+The scores are lower bounds, because only the highest cell of each square of about 1.9 km was examined; a search on a regular grid gave scores about 8% higher in high-scoring cells and 17% higher in others (see RULES.md, section 5). A score is not a measure of beauty. The order of the highest scores depends on the details of the definition, so the tables should not be used as a ranking of sites.
 
 ## Code and results
 
@@ -49,6 +49,7 @@ Each folder in `kod` holds the scripts of one step together with their results.
 | `kod/isik` | Sunlight | `gok.py`, `tarama.py`, `ozet.py`, `zaman.py`, `duyarlilik.py`, `ince_isik.py 0 2`, `ince_isik.py 1 2`, `ince_isik.py ozet`, `denetim_harita.py`, `denetim_foto.py` (after `kod/sinama`); `yakinsama.py` checks the step sizes and takes the arguments given in the file |
 | `kod/sinama` | Test against Apollo 17 photographs | `ufuk_cikar.py`, `arti.py`, `yonler.py`, `karsilastir.py`, `ozet.py`, `yarim.py` |
 | `kod/yer` | Landing access, south pole | `bolgeler.py`, `kutup.py`, `kutup.py ek`, `kusak.py`, `kusak.py denetim`, `yerinde.py`, `bolge_gezi.py`, `kare20.py`, `ozet_yer.py`, `denetim_egim.py` |
+| `kod/ek` | Further checks of the computation (RULES.md, section 5) | `arama.py`, `aralik.py`, `isik_ikinci.py`, `yuruyus.py`, `toplamlar.py`; each runs on its own but needs the intermediate files of the full computation |
 | `kod/makale` | Additional numbers, tables and figures of the article | `goz_hizasi.py`, `kesit6.py`, `goz_ince.py`, `ek_hesap.py`, `gunes_yuk.py`, `boylam.py`, `sahneler.py e g d`, `tablolar.py`, `sekiller.py`, `tablo_en.py` |
 
 `kod/olcut/ilk_bicim` holds the first form of the score and `kod/sinama/ilk` the first comparison with the photographs; both were superseded (see RULES.md).
@@ -71,7 +72,7 @@ For the full computation, `python -X utf8 kod/veri_indir.py` downloads about 5 G
 
 ## Words used in names and columns
 
-*aday* candidate, *ağırlık* weight, *aydınlık* lit, *bağıntı* correlation, *biçim* shape, *boy* height difference, *boylam* longitude, *bölge* region, *çift* pair, *denetim* check, *durak* station, *Dünya* Earth, *eğim* slope or tilt, *en az* / *en yüksek* lowest / highest, *enlem* latitude, *evre* phase, *fark* difference, *gezi* walk, *göz hizası* eye level, *görünme* visibility, *Güneş* Sun, *harf* letter, *heybet* extent, *hücre* cell, *ince* fine (60 m), *inilebilir* landable, *ışık* light, *ışıklı* / *ışıksız* sunlit score / score without sunlight, *iyi zaman* favourable time, *kaba* coarse (237 m), *kabul* share of trials, *kare* frame or square, *kesit* profile, *kot* height, *kök (kok)* root mean square, *kuşak* belt, *kutup* pole, *odak* focal length, *ölçüt* criterion, *ortanca* median, *özet* summary, *pay* share, *puan* score, *saat* hour, *sağlamlık* robustness, *sahne* scene, *sınama* test, *sıra* rank, *sırt* ridge, *süre* duration, *tablo* table, *tarama* survey, *ufuk* skyline, *uzak* far, *yakınlık* near share, *yarım* half, *yatık* roll, *yer* place, *yol* path, *yön* direction.
+*aday* candidate, *ağırlık* weight, *aralık* step, *arama* search, *aydınlık* lit, *bağıntı* correlation, *biçim* shape, *boy* height difference, *boylam* longitude, *bölge* region, *çift* pair, *denetim* check, *durak* station, *düzenli* regular, *Dünya* Earth, *eğim* slope or tilt, *ek* additional, *en az* / *en yüksek* lowest / highest, *enlem* latitude, *evre* phase, *fark* difference, *gezi* walk, *göz hizası* eye level, *görünme* visibility, *Güneş* Sun, *harf* letter, *heybet* extent, *hücre* cell, *ikinci* second, *ince* fine (60 m), *inilebilir* landable, *ışık* light, *ışıklı* / *ışıksız* sunlit score / score without sunlight, *iyi zaman* favourable time, *kaba* coarse (237 m), *kabul* share of trials, *kare* frame or square, *kesit* profile, *kot* height, *kök (kok)* root mean square, *kuşak* belt, *kutup* pole, *odak* focal length, *ölçüt* criterion, *ortanca* median, *özet* summary, *pay* share, *puan* score, *saat* hour, *sağlamlık* robustness, *sahne* scene, *sınama* test, *sıra* rank, *sırt* ridge, *süre* duration, *tablo* table, *tarama* survey, *ufuk* skyline, *uzak* far, *yakınlık* near share, *yarım* half, *yatık* roll, *yer* place, *yol* path, *yön* direction, *yürüyüş* walk.
 
 ## Limits
 

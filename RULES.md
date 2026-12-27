@@ -64,3 +64,17 @@ If any of the three was not met, no ranking was to be given, only the map. This 
 | Among points in the highest quarter for both sunlight and Earth visibility, the 90th percentile of the score is at least twice the median | 3.0 | met |
 
 **Changes.** The parts of three regions beyond 6° from the pole were added to the summaries of the regions. Two measurements were added for comparison: 25,000 random landable points and 400 random squares of 20 km in the limb belt. A first run had used only one half of the polar elevation window; the slope check revealed this and the computation was repeated.
+
+## 5. Further checks
+
+These checks were added after the main results were known, and no limits were set for them. Code and results are in `kod/ek`.
+
+| Question | Check | Result |
+|---|---|---|
+| Does the choice of the highest cell of each square shape the result? | Regular grid of about 470 m in 24 cells (ten from the highest tenth), then every 237 m cell around the 25 best points | Best scores higher by 8% (median of the ten) and 17% (the other 14); rank correlation of the cells 0.98; share of the extent above eye level 10% against 9%. The scores are lower bounds, the pattern stays |
+| Are the steps fine enough? | Azimuth step of 0.125° instead of 1° at 200 places; daily Horizons positions instead of five-day PyEphem positions at 170,504 points | Score changes by about 1% at most; by 0.02° (median) |
+| Is the lit part of the terrain computed correctly? | Separate routine at 20 places: exact direction of Earth at each instant, every visible piece of terrain counted by the angle it fills, ray traced towards the Sun | Correlation 0.9996, median ratio 0.985 (0.89-1.01); favourable time differs by 0.8 percentage points at most |
+| Does a walk from a landable point lead to a good view? | 6000 random landable points in the limb belt below 60° latitude and 5000 near the south pole, 237 m model | Share with a score of at least 1°: 5% at the point and 17% within a walk; near the south pole 14% and 38% |
+| Do the candidate regions differ from the random squares only because of model or size? | Regions computed on the 237 m model; the largest region divided into 12 squares of about 19 km | Scores differ by 0.4° at most and the comparison is unchanged; median of the 12 squares 4.1° |
+
+**Shares of the score left in sunlight.** The article compares the best point of a cell without sunlight and the best with it. At the point with the highest *S* itself 15% instead of 16% remains over all cells, and 2% instead of 9% beyond 80° latitude. Above 60° latitude and within 30° of the central meridian, favourable instants fill 1.3% of the time at the best sunlit point of the median cell and 3.5% at most.

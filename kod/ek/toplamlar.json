@@ -1,0 +1,139 @@
+{
+ "gok_ve_zaman_adimi": {
+  "nokta": 170504,
+  "fark_ortanca": 0.017,
+  "fark_y99": 0.117
+ },
+ "kalan_pay": {
+  "hucre": 1155,
+  "toplam_ayni_nokta": 0.151,
+  "toplam_ayri_en_iyi": 0.161,
+  "enlem 0-30": {
+   "hucre": 399,
+   "ayni_nokta": 0.198,
+   "ayri_en_iyi": 0.199
+  },
+  "enlem 30-40": {
+   "hucre": 132,
+   "ayni_nokta": 0.194,
+   "ayri_en_iyi": 0.195
+  },
+  "enlem 40-50": {
+   "hucre": 132,
+   "ayni_nokta": 0.178,
+   "ayri_en_iyi": 0.178
+  },
+  "enlem 50-60": {
+   "hucre": 154,
+   "ayni_nokta": 0.156,
+   "ayri_en_iyi": 0.158
+  },
+  "enlem 60-70": {
+   "hucre": 162,
+   "ayni_nokta": 0.106,
+   "ayri_en_iyi": 0.119
+  },
+  "enlem 70-80": {
+   "hucre": 118,
+   "ayni_nokta": 0.057,
+   "ayri_en_iyi": 0.105
+  },
+  "enlem 80-90": {
+   "hucre": 58,
+   "ayni_nokta": 0.022,
+   "ayri_en_iyi": 0.086
+  }
+ },
+ "uygun_an_yuzde_60_ustu_enlem": {
+  "boylam 0-30": {
+   "hucre": 74,
+   "ortanca": 1.33,
+   "en_cok": 3.45
+  },
+  "boylam 30-60": {
+   "hucre": 78,
+   "ortanca": 3.49,
+   "en_cok": 5.94
+  },
+  "boylam 60-90": {
+   "hucre": 92,
+   "ortanca": 5.24,
+   "en_cok": 6.99
+  },
+  "boylam 90-180": {
+   "hucre": 94,
+   "ortanca": 4.79,
+   "en_cok": 7.53
+  }
+ },
+ "bolge": {
+  "Peak near Cabeus B": {
+   "alan_km2": 394,
+   "puan_237": 4.53,
+   "puan_60": 4.44,
+   "isikli_237": 0.41,
+   "isikli_60": 0.37
+  },
+  "Haworth": {
+   "alan_km2": 912,
+   "puan_237": 3.69,
+   "puan_60": 3.59,
+   "isikli_237": 0.37,
+   "isikli_60": 0.33
+  },
+  "Malapert Massif": {
+   "alan_km2": 440,
+   "puan_237": 6.14,
+   "puan_60": 5.72,
+   "isikli_237": 0.04,
+   "isikli_60": 0.04
+  },
+  "Mons Mouton Plateau": {
+   "alan_km2": 4491,
+   "puan_237": 6.19,
+   "puan_60": 6.08,
+   "isikli_237": 0.49,
+   "isikli_60": 0.48,
+   "kareler": {
+    "sayi": 12,
+    "ortanca": 4.09,
+    "en_cok": 6.19
+   }
+  },
+  "Mons Mouton": {
+   "alan_km2": 254,
+   "puan_237": 1.68,
+   "puan_60": 1.67,
+   "isikli_237": 0.02,
+   "isikli_60": 0.02
+  },
+  "Nobile Rim 1": {
+   "alan_km2": 405,
+   "puan_237": 0.94,
+   "puan_60": 0.87,
+   "isikli_237": 0.07,
+   "isikli_60": 0.06
+  },
+  "Nobile Rim 2": {
+   "alan_km2": 406,
+   "puan_237": 1.81,
+   "puan_60": 1.85,
+   "isikli_237": 0.19,
+   "isikli_60": 0.19
+  },
+  "de Gerlache Rim 2": {
+   "alan_km2": 394,
+   "puan_237": 4.57,
+   "puan_60": 4.52,
+   "isikli_237": 0.31,
+   "isikli_60": 0.3
+  },
+  "Slater Plain": {
+   "alan_km2": 405,
+   "puan_237": 4.19,
+   "puan_60": 4.1,
+   "isikli_237": 0.68,
+   "isikli_60": 0.69
+  }
+ }
+}

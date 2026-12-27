@@ -1,0 +1,10 @@
+{
+ "yer": 200,
+ "puan_orani": {
+  "ortanca": 1.0,
+  "en_az": 0.989,
+  "en_cok": 1.01
+ },
+ "sira_bagintisi": 1.0,
+ "gorunme_payi_farki_en_cok": 0.0021
+}

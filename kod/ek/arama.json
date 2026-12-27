@@ -1,0 +1,19 @@
+{
+ "sira_bagintisi": 0.983,
+ "ust": {
+  "hucre": 10,
+  "oran_ortanca": 1.083,
+  "oran_en_cok": 1.263,
+  "goz_payi_eski": 0.091,
+  "goz_payi_duzenli": 0.097,
+  "goz_puani_oran_ortanca": 1.092
+ },
+ "obur": {
+  "hucre": 14,
+  "oran_ortanca": 1.174,
+  "oran_en_cok": 1.755,
+  "goz_payi_eski": 0.0,
+  "goz_payi_duzenli": 0.001,
+  "goz_puani_oran_ortanca": 1.092
+ }
+}
